@@ -7,7 +7,7 @@ public:
       int maxFreq=0;
       for(int right=0;right<s.length();right++){
         count[s[right]-'A']++;
-        maxFreq=max(maxFreq,count[s[right]-'A']);
+        maxFreq=max(maxFreq,count[s[right]-'A']);//dutch national flag algo at work
         while((right-left+1)-maxFreq>k){
             count[s[left]-'A']--;
             left++;
