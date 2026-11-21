@@ -7,7 +7,7 @@ public:
 
         for(char c : s) {
 
-            if(c == '(') {
+            if(c == '(')   {
                 low++;
                 high++;
             }
