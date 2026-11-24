@@ -5,7 +5,7 @@ public:
         int low = 0;
         int high = 0;
 
-        for(char c : s) {
+        for(char c :  s) {
 
             if(c ==  '(')   {
                 low++;
